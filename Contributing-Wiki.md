@@ -1,5 +1,9 @@
 Work in Progress, see https://weaviate.io/developers/contributor-guide for existing contributor guide. This content may move to weaviate.io or elsewhere eventually, but putting it here for now.
 
+# Architecture
+
+https://weaviate.io/developers/weaviate/concepts
+
 # How To
 
 [[How To: Add a New HTTP Endpoint]]
@@ -20,7 +24,10 @@ Add a New Vector Index
 
 https://weaviate.io/developers/contributor-guide/weaviate-core/structure
 
-See code comments for each package (e.g.: read code or run `go doc adapters/handlers/rest`, replacing the package path):
+See code comments for each package
+- open code in editor
+- run `go doc adapters/handlers/rest`, replacing the package path
+- go to https://pkg.go.dev/github.com/weaviate/weaviate
 
 TODO update code comments for all these
 
