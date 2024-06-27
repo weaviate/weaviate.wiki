@@ -13,7 +13,7 @@ v1.25.5-178-gae0d0e7e6
 Add a new path to [[openai-specs/schema.json|https://github.com/weaviate/weaviate/blob/ae0d0e7e62d8e0fd8b40d2e66be056801ae81eff/openapi-specs/schema.json#L2218]].
 
 For example, to add `/foo`:
-```
+```json
     "/foo": {
       "get": {
         "description": "get foo",
@@ -37,21 +37,19 @@ For example, to add `/foo`:
     }
 ```
 
-NOTE see other paths for examples of how to add things like post/put, parameters, objects, error returns, etc. See the [[OpenAPI spec|https://swagger.io/specification/]] or find a [[tutorial|https://support.smartbear.com/swaggerhub/docs/en/get-started/openapi-3-0-tutorial.html]] for more details on general OpenAPI syntax questions.
+Note, see other paths for examples of how to add things like post/put, parameters, objects, error returns, etc. See the [[OpenAPI spec|https://swagger.io/specification/]] or find a [[tutorial|https://support.smartbear.com/swaggerhub/docs/en/get-started/openapi-3-0-tutorial.html]] for more details on general OpenAPI syntax questions.
 
 After saving your changes to `schema.json`, run:
-```
+```sh
 ./tools/gen-code-from-swagger.sh 
 ```
 
 Which will generate code you can use in your handler.
 
-
-Now, we're going to add handler/setup functions.
-- NOTE I'm ignoring error responses, metrics, logging, etc for now, see other handler/setup functions for examples of how to use these.
+Now, we're going to add handler/setup functions. Note, I'm ignoring error responses, metrics, logging, etc for now, see other handler/setup functions for examples of how to use these.
 
 Create a new file `adapters/handlers/rest/handlers_foo.go` with the code below:
-```
+```go
 package rest
 
 import (
@@ -77,7 +75,7 @@ func setupFooHandlers(api *operations.WeaviateAPI) {
 ```
 
 Now, register the handler in [[adapters/handlers/rest.configureAPI|https://github.com/weaviate/weaviate/blob/ae0d0e7e62d8e0fd8b40d2e66be056801ae81eff/adapters/handlers/rest/configure_api.go#L465]]:
-```
+```go
 func configureAPI(api *operations.WeaviateAPI) http.Handler {
 	...
 	setupFooHandlers(api)
@@ -86,13 +84,15 @@ func configureAPI(api *operations.WeaviateAPI) http.Handler {
 ```
 
 Run the server from a terminal (note, you may need to clear any `data*/backups*` directories before running this):
-```
+```sh
 ./tools/dev/run_dev_server.sh local-single-node
 ```
 
 In a different terminal, query `/foo`
-```
+```sh
 curl localhost:8080/v1/foo
 ```
 
 You should see "bar" returned. Success!
+
+You can find the endpoint in the swagger page by opening http://localhost:8080/v1/docs in a browser
