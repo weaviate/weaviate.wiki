@@ -1,0 +1,1 @@
+Work in Progress, see https://weaviate.io/developers/contributor-guide for existing contributor guide. This content may move to weaviate.io or elsewhere eventually, but putting it here for now.
