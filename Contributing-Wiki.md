@@ -53,7 +53,7 @@ TODO other?
 
 # Life Of
 
-SchemaManager Operation
+[[Life of a SchemaManager Operation]]
 
 SchemaReader Operation
 
