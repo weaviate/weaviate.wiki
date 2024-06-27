@@ -1,1 +1,0 @@
-[[How To: Add a New HTTP Endpoint]]
