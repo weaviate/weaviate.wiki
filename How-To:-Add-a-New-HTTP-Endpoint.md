@@ -85,12 +85,10 @@ func configureAPI(api *operations.WeaviateAPI) http.Handler {
 }
 ```
 
-Run the server from a terminal:
+Run the server from a terminal (note, you may need to clear any `data*/backups*` directories before running this):
 ```
-./tools/dev/run_dev_server.sh debug
+./tools/dev/run_dev_server.sh local-single-node
 ```
-
-TODO why doesnt running with debug/local-single-node work?
 
 In a different terminal, query `/foo`
 ```
