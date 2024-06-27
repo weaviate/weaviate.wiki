@@ -16,20 +16,20 @@ For example, to add `/foo`:
 ```
     "/foo": {
       "get": {
-        "description": "foo description goes here",
+        "description": "get foo",
         "operationId": "foo.get",
         "x-serviceIds": [
           "weaviate.foo.get"
         ],
         "responses": {
           "200": {
-            "description": "returns the foo",
+            "description": "returns bar",
             "schema": {
               "type": "string"
             }
           }
         },
-        "summary": "get the specified foo",
+        "summary": "get foo",
         "tags": [
           "foo"
         ]
