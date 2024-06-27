@@ -53,7 +53,7 @@ TODO other?
 
 # Life Of
 
-[[Life of a usecases.schema.SchemaManager Operation]]
+[[Life of a cluster.Raft Execute Operation]]
 
 SchemaReader Operation
 
