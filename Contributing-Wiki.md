@@ -1,1 +1,50 @@
 Work in Progress, see https://weaviate.io/developers/contributor-guide for existing contributor guide. This content may move to weaviate.io or elsewhere eventually, but putting it here for now.
+
+# How To
+
+[[How To: Add a New HTTP Endpoint]]
+
+Add a new gRPC Endpoint
+Add Logs
+Add Metrics
+Add Tests
+Debug
+Add a New Vector Index
+
+# Code Structure
+
+See code comments for each package (e.g.: read code or run `go doc adapters/handlers/rest`, replacing the package path):
+
+TODO update code comments for all these
+
+adapters/clients
+adapters/handlers/graphql
+adapters/handlers/grpc
+adapters/handlers/rest
+adapters/repos/db
+adapters/repos/schema
+ci
+client
+cluster
+cmd/weaviate-server
+entities
+openapi-specs
+test
+tools
+usecases
+
+top level files?
+
+https://weaviate.io/developers/contributor-guide/weaviate-core/structure
+
+# Life Of
+
+Startup
+Collections (Classes)
+Objects/Vectors
+Tenants
+Reading/Writing to/from Replicas
+Read Repair
+Async Replication
+Backup/Restore
+Version Upgrade/Downgrade
