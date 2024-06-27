@@ -1,2 +1,3 @@
 - [[Home]]
 - [[Contributing Wiki]]
+- [[How To]]
