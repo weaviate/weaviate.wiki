@@ -24,7 +24,7 @@ Add a New Vector Index
 
 https://weaviate.io/developers/contributor-guide/weaviate-core/structure
 
-See code comments for each package
+See code comments and tests for each package
 - open code in editor
 - run `go doc adapters/handlers/rest`, replacing the package path
 - go to https://pkg.go.dev/github.com/weaviate/weaviate
