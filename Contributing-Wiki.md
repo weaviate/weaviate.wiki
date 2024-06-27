@@ -65,6 +65,8 @@ TODO add any top level files?
 
 # Life Of
 
+Schema Change
+
 Startup
 
 Collections (Classes)
