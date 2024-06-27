@@ -35,6 +35,8 @@ See code comments and tests for each package
 
 TODO update code comments for all packages (starting with [[adapters/clients|https://github.com/weaviate/weaviate/tree/main/adapters/clients]])
 
+TODO mention packages which wont have package docs like entities/grpc/etc
+
 ## CI/CD
 
 ci TODO
