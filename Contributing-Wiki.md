@@ -1,5 +1,7 @@
 Work in progress, see https://weaviate.io/developers/contributor-guide for existing contributor guide. This content may move to weaviate.io or elsewhere eventually, but putting it here for now.
 
+Note, all of these docs will get out of date and I don't expect them to be proactively updated for every code change. These are optional extra documentation for people who want to share knowledge. I believe documented knowledge which is sometimes out of date is still better than not having that, depending on how much time is put into creating it. I'm hopeful that together can can "lazily" update these docs as it's useful to us.
+
 # How To
 
 [[How To: Add a New HTTP Endpoint]]
