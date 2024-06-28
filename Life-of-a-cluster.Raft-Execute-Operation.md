@@ -18,4 +18,6 @@ The cluster.Raft struct implements the [[usecases/schema.SchemaManager|https://g
 
 Let's walk through the "life" or sequence of events that happens when these functions are called.
 
-TODO sequence diagram with lots of text
+TODO sequence diagram with lots of explanation (with links)
+
+TODO walk through what happens when things go wrong (slow apply, flaky apply, deterministic apply failure, network partition both sides, new leader election, snapshot, recovery/catch up, diff results on diff nodes, concurrent "conflicting" applies)
