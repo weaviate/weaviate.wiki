@@ -22,6 +22,10 @@ Add a New Vector Index
 
 https://weaviate.io/developers/weaviate/concepts
 
+## Shard/Tenant Disk Layout
+
+TODO
+
 # Project Structure
 
 ## Go Packages
