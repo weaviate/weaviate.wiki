@@ -20,17 +20,28 @@ Let's walk through the "life" or sequence of events that happens via execute whe
 
 ```mermaid
 sequenceDiagram
-  participant C as Coordinator
-  participant L as Leader
-  participant F as Follower
-  C->>C: cluster.Raft.AddClass
-  C->>C: cluster.Raft.Execute
-  C->>L: cluster/rpc.Client.Apply
-
+  participant c as Coordinator
+  participant l as Leader
+  participant f as Follower
+  c->>c: cluster.Raft.AddClass
+  c->>c: cluster.Raft.Execute
+  c->>l: cluster/rpc.Client.Apply
+  l->>l: cluster/rpc.Server.Apply
+  l->>l: cluster.Raft.Execute
+  l->>l: cluster.Store.Execute
+  l->>l: hashicorp/raft.Apply
+  par Raft apply on coordinator (in parallel/async)
+    c->>c: cluster.Store.Apply
+  and Raft apply on leader (in parallel/async)
+    l->>l: cluster.Store.Apply
+  and Raft apply on follower (in parallel/async)
+    f->>f: cluster.Store.Apply
+  end
 ```
 
-grpc magically handles cluster/rpc.Client.Apply and calls cluster/rpc.Server.Apply (which calls into cluster.Raft.Execute on the leader and uses the result of execute to return the response to the leader), execute calls the internal raft lib apply, then cluster.Store.Apply gets called on every node magically by raft?
+TODO explain restarts (last applied index)
 
-TODO sequence diagram with lots of explanation (with links)
+TODO show schema/store updates
+
 
 TODO walk through what happens when things go wrong (slow apply, flaky apply, deterministic apply failure, network partition both sides, new leader election, snapshot, recovery/catch up, diff results on diff nodes, concurrent "conflicting" applies)
