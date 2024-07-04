@@ -24,7 +24,7 @@ https://weaviate.io/developers/weaviate/concepts
 
 ## Shard/Tenant Disk Layout
 
-TODO
+TODO LSMs, HNSW, etc
 
 # Project Structure
 
