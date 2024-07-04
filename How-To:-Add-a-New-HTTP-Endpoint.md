@@ -4,10 +4,12 @@ Please feel free to augment/extend this!
 
 <details>
 <summary>Weaviate commit/version information</summary>
+<pre>
 commit ae0d0e7e62d8e0fd8b40d2e66be056801ae81eff (HEAD -> main, origin/main, origin/HEAD)
 Date:   Thu Jun 27 17:21:28 2024 +0200
 git describe       
 v1.25.5-178-gae0d0e7e6
+</pre>
 </details>
 
 Add a new path to [[openai-specs/schema.json|https://github.com/weaviate/weaviate/blob/ae0d0e7e62d8e0fd8b40d2e66be056801ae81eff/openapi-specs/schema.json#L2218]].
